@@ -1,0 +1,639 @@
+@import "reset.css";
+@import "normalize.css";
+@import "sociallinks.css";
+
+.clearfix {
+    clear: both;
+}
+
+#wrapper {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.container {
+    max-width: 1270px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ---------------------------------navbar---------------------------------------------- */
+#header {
+    background-color: #223430;
+    padding: 15px 15px;
+    position: relative;
+}
+
+.logo {
+    float: left;
+    position: relative;
+    width: 150px;
+}
+
+.logo a{
+    display: block;
+}
+
+.header-right {
+    width: calc(100% - 150px);
+    display: flex;
+    justify-content: flex-end;
+}
+
+#nav ul,
+.nav_btn ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+#nav ul li,
+.nav_btn ul {
+    margin: 10px 20px;
+}
+
+#nav li a {
+    font-family: 'Poppins';
+    color: rgba(255, 255, 255, 0.5);
+}
+
+#nav ul a:hover {
+    color: white;
+}
+
+#nav ul a.active {
+    color: white;
+}
+
+
+.btn {
+    font-family: 'Poppins';
+    padding: 0 10px;
+}
+
+.text-white a {
+    color: #fff;
+}
+
+.text-yellow a {
+    background: #ffdb43;
+    border-color: #ffdb43;
+    color: #223430;
+    border: 1px #ffdb43 solid;
+    padding: 7.5px 15px;
+    font-weight: 900;
+    margin: 5px;
+}
+
+/* toggle btn */
+.btn-navOpener {
+    align-items: center;
+    color: #fff;
+    display: none;
+    font-size: 20px;
+    height: 40px;
+    justify-content: center;
+    width: 40px;
+    background-color: transparent;
+    border: none;
+    transition: all .3s ease
+}
+
+@media (max-width: 991px) {
+    .btn-navOpener {
+        display: none;
+    }
+}
+
+@media (max-width: 786px) {
+    .btn-navOpener {
+        display: block;
+    }
+}
+.fa-xmark{
+    padding: 10px;
+}
+.nav-opner{
+    display: none;
+    color: #fff;
+    font-size: 18px;
+    margin: 10px 0;
+    transition: all .3s ease
+}
+
+/* ------------------------banner----------------------------------- */
+.main-banner {
+    background-color: #223430;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.banner {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.banner .col {
+    flex: 0 0 50%;
+    padding: 100px 0;
+}
+
+.banner-title h1 {
+    text-align: left;
+    color: #fff;
+}
+
+.banner-text {
+    color: #FFF;
+    font-family: 'Poppins';
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 30px;
+    opacity: 0.699999988079071;
+}
+
+
+.banner-btn a {
+    border: 1px solid hsla(0, 0%, 100%, .4);
+    color: #fff;
+    display: inline-block;
+    padding: 10px 50px;
+    text-align: center;
+    font-family: 'Poppins';
+}
+
+.custumer-slider {
+    padding: 70px 0;
+}
+
+/* --------------------------cards----------------------- */
+.cards,
+.card-blog {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card .col,
+.cards .col,
+.card2 .col,
+.card3 .col,
+.card-blog .col {
+    flex: 0 0 33.3%;
+    padding: 15px;
+}
+
+
+.card-body {
+    padding: 30px;
+}
+
+.bg-soft-danger {
+    background-color: #FFF8DD;
+}
+
+.bg-soft-blue {
+    background-color: #E5F1F7;
+}
+
+.bg-soft-success {
+    background-color: #daf4ee;
+}
+
+.card-text {
+    opacity: 0.699999988079071;
+}
+
+/*---------------------------- slider------------------------------ */
+
+.card_data,
+.card_contant {
+    filter: drop-shadow(0px 1px 5.5px rgba(1, 1, 1, 0.07));
+    background-color: #FEFEFE;
+}
+
+.card_data img,
+.card_contant img {
+    width: 100%;
+}
+
+.user-discribtion {
+    padding: 0 20px 20px 20px;
+}
+
+.card_data a,
+.card_contant a {
+    font-family: 'Source Sans Pro';
+    text-decoration-line: none;
+    color: #18c98e;
+}
+
+.slick-prev {
+    position: absolute;
+    top: 0;
+    margin: 500px 0 0 1095px;
+}
+
+.slick-next {
+    margin: 5px 0 0 70px;
+}
+
+.slick-prev,
+.slick-next {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 13px;
+    cursor: pointer;
+    background-color: transparent;
+    color: black;
+}
+
+
+/* Opportunity */
+.opportunity h1 {
+    text-align: left;
+}
+
+.opp-text {
+    color: #000;
+    font-family: 'Poppins';
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 34px;
+    letter-spacing: -0.22px;
+    opacity: 0.5;
+    padding: 0 0 20px 0;
+}
+
+.opp-img {
+    text-align: center;
+}
+
+.btn-primary {
+    color: #223430;
+    border: 1px #ffdb43 solid;
+    padding: 7.5px 15px;
+    font-weight: 900;
+    margin: 5px;
+}
+
+.btn-secondary {
+    background: #ffdb43;
+    border-color: #ffdb43;
+    color: #223430;
+    border: 1px #ffdb43 solid;
+    padding: 7.5px 15px;
+    font-weight: 900;
+    margin: 5px;
+}
+
+/* -------------------------Blogs------------------------ */
+.blogs_button a {
+    color: #223430;
+    text-align: center;
+    font-family: 'Source Sans Pro';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: -0.16px;
+    border: 1px #999 solid;
+    padding: 10px 30px 10px 30px;
+}
+
+.blogs_button {
+    text-align: center;
+    padding: 50px 0;
+}
+
+/* ------------------------footer------------------------------- */
+
+#footer {
+    background-color: #223430;
+}
+
+.footer_contant {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px 0 30px 0;
+}
+
+.col-lg-7 {
+    width: 50%;
+    padding: 10px 0 0 0;
+
+}
+
+.col-lg-5 {
+    width: 30%;
+    padding: 0 0 0 150px;
+}
+
+.footer_text h3 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    color: rgba(255, 255, 255, 0.9);
+
+}
+
+.footer_text {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    color: #FFFFFF;
+}
+
+.footer_text i {
+    padding-right: 8px;
+}
+
+.nav_items {
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+
+.nav_items li a {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    color: rgba(255, 255, 255, 0.5);
+    list-style-type: none;
+    text-decoration: none;
+    text-align: start;
+    padding-right: 14px;
+}
+
+.nav_items a:hover {
+    color: white;
+}
+
+.nav_items a.active {
+    color: white;
+}
+
+form input {
+    background: hsla(0, 0%, 100%, .12);
+    border: none;
+    border-radius: 0;
+    color: #fff;
+    font-style: italic;
+    height: 40px;
+    line-height: 40px;
+    padding: 0 50px !important;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 21px;
+    margin: 0 5px 0 5px;
+}
+
+form button {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 21px;
+    color: #FFFFFF;
+    padding: 8px 30px 8px 30px !important;
+    background-color: transparent;
+    border: 1px hsla(0, 0%, 100%, .12) solid;
+}
+
+.footer_logo img {
+    vertical-align: top;
+    padding-bottom: 30px;
+}
+
+.fa_icon i {
+    color: #FEFEFE;
+    text-align: left;
+    font-size: 14px;
+    border-radius: 50px;
+    background-color: hsla(0, 0%, 100%, .12);
+    padding: 12px 10px 0 10px;
+    height: 40px;
+    width: 40px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hr {
+    color: hsla(0, 0%, 100%, .12);
+}
+
+/* footer_bottum */
+.footer_bottum .text-white {
+    padding: 20px 0 20px 0;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+
+/* media query */
+@media screen and (max-width:580px) {
+    .slick-prev {
+        margin: 434px 0 0 40px;
+    }
+
+    .slick-next {
+        margin: 0 0 0 450px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .banner .col {
+        flex: 0 0 100%;
+        padding: 30px 0;
+    }
+
+    .banner-title h1 {
+        text-align: center;
+        font-size: 50px;
+    }
+
+    .banner-text {
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .banner-btn,
+    .opportunity h1,
+    .opp-text,
+    .opp-btn {
+        text-align: center;
+    }
+
+    .banner-img {
+        text-align: center;
+    }
+
+    .cards .col,
+    .card-blog .col {
+        flex: 0 0 100%;
+        padding: 15px;
+    }
+
+
+    .col-lg-7 {
+        width: 100%;
+    }
+
+    .col-lg-5 {
+        width: 100%;
+        padding: 0;
+    }
+
+    form input {
+        padding: 5px 20px 5px 20px !important;
+    }
+
+    form button {
+        padding: 8px 20px 8px 20px !important;
+    }
+
+    .nav_items {
+        display: inline;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .banner-title h1 {
+        font-size: 50px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .banner .col {
+        padding: 60px 0;
+    }
+
+    .cards .col {
+        flex: 0 0 100%;
+        padding: 15px;
+    }
+
+    .slick-next {
+        margin: 5px 0 0 640px;
+    }
+
+    .slick-prev {
+        margin: 443px 0 0 40px;
+    }
+
+    .banner .col {
+        padding: 50px 0;
+    }
+
+    .col-lg-7 {
+        width: 100%;
+    }
+
+    .col-lg-5 {
+        width: 100%;
+        padding: 0;
+    }
+
+    form input {
+        padding: 5px 20px 5px 20px !important;
+    }
+
+    form button {
+        padding: 8px 20px 8px 20px !important;
+    }
+
+    .nav_items {
+        display: inline;
+    }
+}
+
+@media screen and (max-width:1024px) {
+
+    .slick-next {
+        margin: 5px 0 0 870px;
+    }
+
+    .slick-prev {
+        position: absolute;
+        top: 0;
+        margin: 470px 0 0 40px;
+    }
+
+    .banner .col {
+        padding: 70px 0;
+    }
+
+    .col-lg-5 {
+        padding: 0 0 0 70px;
+    }
+
+    .col-lg-7 {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width:1200px) {
+    .slick-next {
+        margin: 5px 0 0 1070px;
+    }
+
+    .slick-prev {
+        position: absolute;
+        top: 0;
+        margin: 490px 0 0 40px;
+    }
+
+    .col-lg-5 {
+        padding: 0 0 0 70px;
+    }
+
+    .col-lg-7 {
+        width: 70%;
+    }
+/* -----------for nav bar ------------*/
+    .header-right nav {
+        position: fixed;
+        left: 0;
+        top:0;
+        bottom: 0;
+        width: 250px;   
+        background-color: #ffdb43;
+        z-index: 99999;
+        display: none;
+    }
+    .header-right nav ul{
+        height: 30vh;
+        flex-direction: column;
+    }
+    #nav ul a{
+        color:#000;
+    }
+    #nav ul a.active{
+        color: #fff;
+    }
+    #nav ul a.hover{
+        color: #ffdb43;
+    }
+    .nav-opner{
+        display: block;
+    }
+}

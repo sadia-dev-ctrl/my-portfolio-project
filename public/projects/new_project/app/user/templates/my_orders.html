@@ -1,0 +1,48 @@
+{% extends 'base1.html' %}
+{% block content %}
+<div class="container py-5">
+    <h3 class="mb-4 fw-bold text-primary">
+        <i class="fas fa-box-open me-2"></i>My Orders
+    </h3>
+    <div class="table-responsive bg-light p-4 rounded shadow-sm">
+        <table class="table table-striped align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th>#</th>
+                    <th>Products</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for order in orders %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>
+                        <ul class="mb-0">
+                            {% for item in order.items %}
+                            <li>{{ item.product.product_name }} (x{{ item.quantity }})</li>
+                            {% endfor %}
+                        </ul>
+                    </td>
+                    <td>${{ "%.2f"|format(order.total_amount) }}</td>
+                    <td>
+                        <span class="badge 
+                            {% if order.status == 'Pending' %}bg-warning
+                            {% elif order.status == 'Shipped' %}bg-info
+                            {% elif order.status == 'Delivered' %}bg-success
+                            {% else %}bg-secondary{% endif %}">
+                            {{ order.status }}
+                        </span>
+                    </td>
+                    <td>{{ order.date.strftime('%Y-%m-%d %H:%M') }}</td>
+                </tr>
+                {% else %}
+                <tr><td colspan="5" class="text-center">No orders found.</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

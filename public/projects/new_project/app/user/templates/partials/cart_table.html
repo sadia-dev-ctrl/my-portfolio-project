@@ -1,0 +1,25 @@
+<div id="cart-wrapper">
+    <table class="table align-middle">
+      <thead class="table-light">
+        <tr>
+          <th>Image</th>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Subtotal</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in cart_items %}
+          {% include 'partials/cart_row.html' %}
+        {% endfor %}
+        <tr>
+          <td colspan="4" class="text-end fw-bold">Total</td>
+          <td class="fw-bold">${{ '%.2f'|format(total) }}</td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  

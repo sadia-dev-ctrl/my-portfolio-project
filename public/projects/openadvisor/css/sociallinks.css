@@ -1,0 +1,30 @@
+
+.social-links {
+    list-style: none;
+    margin: 0;
+    padding: 15px 0;
+    justify-content: center;
+    display: flex;
+}
+
+.social-links li {
+    margin: 5px;
+}
+
+.social-links a,.icon-box i {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    color: #034694;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: -5px -5px 15px #fff, 5px 5px 5px #babecc;
+}
+.social-links a:hover{
+    box-shadow: -2px -2px 5px #fff, 2px 2px 5px #00628A;
+}
+

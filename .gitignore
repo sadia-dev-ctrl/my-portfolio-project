@@ -1,0 +1,38 @@
+# === React ===
+/node_modules
+/.pnp
+.pnp.js
+/coverage
+/build
+
+# === Logs and OS files ===
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Environment Variables ===
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# === Python / Flask ===
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+*.log
+*.pot
+*.mo
+*.pyc
+env/
+venv/
+backend/__pycache__/
+backend/env/
+backend/venv/
+
+# === Flask Migrations (Optional) ===
+migrations/
+instance/

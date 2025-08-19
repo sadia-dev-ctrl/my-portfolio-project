@@ -3,17 +3,17 @@ export const data = {
         {
             title: 'Secondary',
             subTitle: 'Government Girls School',
-            description: '10th Class'
+            description: '2016 - 2018'
         },
         {
             title: 'Intermediate',
             subTitle: 'PGC',
-            description: '12th Class in Computer'
+            description: '2018 - 2020'
         },
         {
             title: 'Bachelor’s in Computer Science',
             subTitle: 'IUB',
-            description: 'BSCS'
+            description: '2020 - 2024'
         }
     ]
 };

@@ -12,8 +12,9 @@ export default function Home() {
 
   }
   return (
-    <div className='wrapper'>
-    <section id='home' className='home'>
+    <div className='wrapper' >
+      <br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+    <section id='home' className='home' style={{  marginTop: "-0px" }}  >
       <div className='home__text-wrapper'>
           <h1>
             Hello, I'm Sadia Yousaf
@@ -21,7 +22,7 @@ export default function Home() {
             Full-Stack Web Developer
           </h1>
       </div>
-      <Animate play duration={1.5} delay={1} start={{transform:'translateY(550px)',}} end={{transform:'translateX(0px)',}}>
+      <Animate play duration={1} delay={0.5} start={{transform:'translateY(550px)',}} end={{transform:'translateX(0px)',}}>
         <div className='home__contact-me'>
           <button onClick={handleNavigateToContactMePage}>Contact Me</button>
         </div>

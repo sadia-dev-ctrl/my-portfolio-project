@@ -1,35 +1,43 @@
-import { Routes, Route, useLocation } from "react-router-dom";
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import Home from "./containers/home";
 import About from "./containers/about";
 import Resume from "./containers/resume";
 import Skills from "./containers/skills";
 import Portfolio from "./containers/portfolio";
 import Contact from "./containers/contact";
-
-import "./App.scss";
 import Navbar from "./components/navBar";
-import Particles from "react-tsparticles";
-import particlesConfig from "./utils.js/particles";
+import "./App.scss";
 
 function App() {
   const location = useLocation();
-  console.log(location) // ✅ No error now
+
+  // Scroll to section when route changes
+  useEffect(() => {
+    const sectionId = location.pathname.substring(1) || "home";
+    const section = document.getElementById(sectionId);
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" });
+    }
+  }, [location]);
 
   return (
     <div className="App">
-      {/* <Particles params={particlesConfig} /> */}
-      <div className='wrapper'>
-      <Navbar />
-      <div className="App__main-page-content">
-      <Routes>
-        <Route index path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/resume" element={<Resume />} />
-        <Route path="/skills" element={<Skills />} />
-        <Route path="/portfolio" element={<Portfolio />} />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
-      </div>
+      <div className="wrapper">
+        <Navbar />
+        <br/><br/><br/><br/><br/><br/><br/><br/>
+        <Home />
+        <br/><br/><br/><br/>
+        <div className="App__main-page-content">
+          <br/><br/><br/><br/>
+          
+          <About />
+          <Skills />
+          <Resume />
+          
+          <Portfolio />
+          <Contact />
+        </div>
       </div>
     </div>
   );

@@ -1,79 +1,85 @@
-
 .skills {
-   
-  
-    &__content-wrapper {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 20px;
-      
-      width: 100%;
+  &__content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    padding: 60px 20px 20px; // 👈 Adds equal space from above
 
-    //   max-width: 1200px;
+    &__inner-content {
+      flex: 0 0 300px; // 👈 Fixed box size
+      max-width: 300px;
+      min-height: 350px; // 👈 Ensures equal box height (adjust as needed)
+      background-color: #1a1a1a;
+      border-radius: 12px;
       padding: 20px;
-  
-      &__inner-content {
-        
+      box-shadow: 0 4px 12px rgba(198, 241, 9, 0.15);
 
-        flex: 1;
-        min-width: 300px;
-        max-width: 400px;
-        
-        &__category-text {
-          display: inline-block;
-          color: var(--yellow-theme-sub-text-color);
-          font-size: 22px;
-          font-weight: 700;
-          text-transform: uppercase;
-          padding: 5px 10px;
-          border-bottom: 2px solid var(--yellow-theme-main-color);
-          position: relative;
-          margin-bottom: 20px;
-  
-          &::before,
-          &::after {
-            position: absolute;
-            content: '';
-            width: 2px;
-            height: 5px;
-            background-color: var(--yellow-theme-main-color);
-            bottom: -2px;
-          }
-          &::before {
-            left: 0;
-          }
-          &::after {
-            right: 0;
-          }
+      &__category-text {
+        display: inline-block;
+        color: var(--yellow-theme-sub-text-color);
+        font-size: 22px;
+        font-weight: 700;
+        text-transform: uppercase;
+        padding: 5px 10px;
+        border-bottom: 2px solid var(--yellow-theme-main-color);
+        position: relative;
+        margin-bottom: 20px;
+
+        &::before,
+        &::after {
+          position: absolute;
+          content: '';
+          width: 2px;
+          height: 5px;
+          background-color: var(--yellow-theme-main-color);
+          bottom: -2px;
         }
-  
-        .progressbar-wrapper {
-          padding: 15px 0;
-          
-          p {
-            font-size: 1.4rem;
-            margin-bottom: 10px;
-            font-weight: 500;
-            text-transform: uppercase;
-            color: var(--yellow-theme-sub-text-color);
-          }
-  
-          .progress-bar {
-            height: 8px;
+
+        &::before {
+          left: 0;
+        }
+
+        &::after {
+          right: 0;
+        }
+      }
+
+      .progressbar-wrapper {
+        padding: 15px 0;
+
+        p {
+          font-size: 1.4rem;
+          margin-bottom: 10px;
+          font-weight: 500;
+          text-transform: uppercase;
+          color: var(--yellow-theme-sub-text-color);
+        }
+
+        .progress-bar {
+          height: 8px;
+          border-radius: 5px;
+          background-color: #eee;
+          position: relative;
+
+          &__fill {
+            height: 100%;
             border-radius: 5px;
-            background-color: #eee;
-            position: relative;
-  
-            &__fill {
-              height: 100%;
-              border-radius: 5px;
-              background-color: var(--yellow-theme-main-color);
-              transition: width 0.5s ease-in-out;
-            }
+            background-color: var(--yellow-theme-main-color);
+            transition: width 0.5s ease-in-out;
           }
         }
       }
     }
   }
+}
+
+.progressbar-label {
+  display: flex;
+  justify-content: space-between;
+  color: var(--yellow-theme-sub-text-color);
+  font-size: 18px;
+  margin-bottom: 5px;
+}

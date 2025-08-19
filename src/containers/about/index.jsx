@@ -22,8 +22,7 @@ const personalDetails = [
     value: "yousafsadia116@gmail.com",
   },
   {
-    label: "Contact No",
-    value: "03223983155",
+    
   },
 ];
 
@@ -32,7 +31,7 @@ const jobSummary =
 
 export default function About() {
   return (
-    <section id="about" className="about">
+    <section id="about" className="about" style={{ paddingTop: "80px", marginTop: "-80px" }}>
       <PageHeaderContent
         headerText="About Me"
         icon={<BsInfoCircleFill size={40} />}

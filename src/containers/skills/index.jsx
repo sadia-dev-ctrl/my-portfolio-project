@@ -10,7 +10,7 @@ import './styles.scss'
 
 export default function Skills() {
   return (
-    <section id="skills" className="skills">
+    <section id="skills" className="skills"  style={{ paddingTop: "80px", marginTop: "-80px" }}>
       <PageHeaderContent
         headerText="My Skills"
         icon={<BsInfoCircleFill size={40} />}
@@ -29,17 +29,21 @@ export default function Skills() {
               <div>
                 {
                   item.data.map((skillItem,j)=>(
-                    <AnimateKeyframes play duration={1} keyframes={['Opacity:1' , 'opacity:0']}
-                    iterationCount='1'>
-                      <div className="progressbar-wrapper" key={j}>
-                        <p>{skillItem.skillName}</p>
-                        <Line percent={skillItem.percentage} strokeWidth='2'
-                        strokeColor='var(--yellow-theme-main-color)'
-                        trailWidth={'2'}
-                        strokeLinecap="square"/>
-
-                      </div>
-                    </AnimateKeyframes>
+                    <AnimateKeyframes play duration={1} keyframes={['opacity:1', 'opacity:0']} iterationCount="1">
+  <div className="progressbar-wrapper" key={j}>
+    <div className="progressbar-label">
+      <span>{skillItem.skillName}</span>
+      <span>{skillItem.percentage}%</span>
+    </div>
+    <Line
+      percent={skillItem.percentage}
+      strokeWidth={2}
+      strokeColor="var(--yellow-theme-main-color)"
+      trailWidth={2}
+      strokeLinecap="square"
+    />
+  </div>
+</AnimateKeyframes>
                   ))
                 }
               </div>
@@ -47,6 +51,7 @@ export default function Skills() {
           </div>
         ))}
       </div>
+      
     </section>
   );
 }

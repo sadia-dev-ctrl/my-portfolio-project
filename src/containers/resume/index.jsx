@@ -9,30 +9,29 @@ import './styles.scss';
 import { Link } from 'react-router-dom';
 export default function Resume() {
   return (
-    <section id='resume' className='resume'>
+    <section id='resume' className='resume' style={{ paddingTop: "80px", marginTop: "-80px" }}>
     <PageHeaderContent
       headerText="My Resume"
       icon={<BsInfoCircleFill size={40}/>}/>
       <div className='timeline'>
-        <div className='timeline__education'>
-        <Animate
+      <Animate
               play
               duration={1}
               delay={0.3}
               start={{ transform: "translateX(-1300px)" }}
               end={{ transform: "translateX(0px)" }}
             >
-          <h3 className='timeline__education__header-text'  style={{ color: "var(--yellow-theme-main-color)" }}>
-            Education
-          </h3>
+          <h3 className='portfolio__content__text' style={{ color: "var(--yellow-theme-main-color)" }}>EDUCATION</h3>
           </Animate>
+        <div className='timeline__education'>
+        
           
               {
                 data?.education?.map((item,i)=>(
                   <Animate
               play
               duration={1}
-              delay={0.3}
+              delay={0.1}
               start={{ transform: "translateX(-1300px)" }}
               end={{ transform: "translateX(0px)" }}
             >
@@ -57,21 +56,21 @@ export default function Resume() {
           
 
         </div>
-        {/* <Animate 
+        <Animate 
   play 
-  duration={1.5} 
-  delay={1} 
+  duration={1.2} 
+  delay={0} 
   start={{ transform: 'translateY(550px)' }} 
   end={{ transform: 'translateX(0px)' }}
 >
   <div className='home__contact-me'>
     <button 
-      onClick={() => window.open('/CV-SADIA-YOUSAF.pdf', '_blank')}
+      onClick={() => window.open('/cV_SADIA.pdf', '_blank')}
     >
       MY CV
     </button>
   </div>
-</Animate> */}
+</Animate>
 
       </div>
 
